@@ -1,0 +1,6 @@
+C:\Users\Usuario\OneDrive\Documentos\Visual Studio 2022 (ejericios)\Ejercicios_semana_03\Practica_char_EF\Bilioteca_1\bin\Debug\Bilioteca_1.dll
+C:\Users\Usuario\OneDrive\Documentos\Visual Studio 2022 (ejericios)\Ejercicios_semana_03\Practica_char_EF\Bilioteca_1\bin\Debug\Bilioteca_1.pdb
+C:\Users\Usuario\OneDrive\Documentos\Visual Studio 2022 (ejericios)\Ejercicios_semana_03\Practica_char_EF\Bilioteca_1\obj\Debug\Bilioteca_1.csproj.AssemblyReference.cache
+C:\Users\Usuario\OneDrive\Documentos\Visual Studio 2022 (ejericios)\Ejercicios_semana_03\Practica_char_EF\Bilioteca_1\obj\Debug\Bilioteca_1.csproj.CoreCompileInputs.cache
+C:\Users\Usuario\OneDrive\Documentos\Visual Studio 2022 (ejericios)\Ejercicios_semana_03\Practica_char_EF\Bilioteca_1\obj\Debug\Bilioteca_1.dll
+C:\Users\Usuario\OneDrive\Documentos\Visual Studio 2022 (ejericios)\Ejercicios_semana_03\Practica_char_EF\Bilioteca_1\obj\Debug\Bilioteca_1.pdb
